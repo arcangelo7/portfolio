@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/arcangelo7/portfolio/compare/v2.0.0...v2.0.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **cv:** show teaching tutor as an ongoing role [release] ([d327bad](https://github.com/arcangelo7/portfolio/commit/d327bad6e2098528b6b87936f50d6596cf8b83e8))
+
 # [2.0.0](https://github.com/arcangelo7/portfolio/compare/v1.12.3...v2.0.0) (2026-11-15)
 
 
