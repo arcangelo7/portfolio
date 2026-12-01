@@ -344,7 +344,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get universityBologna => 'Alma Mater Studiorum Università di Bologna';
 
   @override
-  String get tutorPeriod => '1 Ott 2022 - 1 Mag 2023; 1 Ott 2025 - 15 Mag 2026';
+  String get tutorPeriod => '1 Ott 2022 - 1 Mag 2023; 1 Ott 2025 - Presente';
 
   @override
   String get tutorDescription =>

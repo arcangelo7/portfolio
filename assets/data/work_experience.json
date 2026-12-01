@@ -14,6 +14,21 @@
     "order": 0
   },
   {
+    "id": "tutor",
+    "startDate": "2022-10-01",
+    "endDate": null,
+    "current": true,
+    "companyKey": "ficlit",
+    "titleKey": "tutorTitle",
+    "periodKey": "tutorPeriod",
+    "descriptionKey": "tutorDescription",
+    "attachments": [
+      {"type": "announcement", "url": "https://bandi.unibo.it/s/aform7/aform-settore-servizi-didattici-lettere-lingue-bando-di-selezione-per-soli-titoli-per-l-attribuzione-di-attivita-di-tutorato-a-a-2022-23-presso-il-dipartimento-di-filologia-classica-e-italianistica/view", "label": "2022-23"},
+      {"type": "announcement", "url": "https://bandi.unibo.it/s/aform7/aform-settore-servizi-didattici-lettere-lingue-bando-di-selezione-per-soli-titoli-per-l-attribuzione-a-titolo-oneroso-di-contratti-di-tutorato-didattico-per-i-corsi-di-studio-del-dipartimento-di-filologia-classica-e-italianistica-per-l-a-a-2025-2026/view", "label": "2025-26"}
+    ],
+    "order": 1
+  },
+  {
     "id": "research_grant_holder",
     "startDate": "2025-11-01",
     "endDate": "2026-03-31",
@@ -24,21 +39,6 @@
     "descriptionKey": "researchGrantHolderDescription",
     "attachments": [
       {"type": "announcement", "url": "https://bandi.unibo.it/ricerca/borse-ricerca?id_bando=4891"}
-    ],
-    "order": 1
-  },
-  {
-    "id": "tutor",
-    "startDate": "2022-10-01",
-    "endDate": "2026-05-15",
-    "current": false,
-    "companyKey": "ficlit",
-    "titleKey": "tutorTitle",
-    "periodKey": "tutorPeriod",
-    "descriptionKey": "tutorDescription",
-    "attachments": [
-      {"type": "announcement", "url": "https://bandi.unibo.it/s/aform7/aform-settore-servizi-didattici-lettere-lingue-bando-di-selezione-per-soli-titoli-per-l-attribuzione-di-attivita-di-tutorato-a-a-2022-23-presso-il-dipartimento-di-filologia-classica-e-italianistica/view", "label": "2022-23"},
-      {"type": "announcement", "url": "https://bandi.unibo.it/s/aform7/aform-settore-servizi-didattici-lettere-lingue-bando-di-selezione-per-soli-titoli-per-l-attribuzione-a-titolo-oneroso-di-contratti-di-tutorato-didattico-per-i-corsi-di-studio-del-dipartimento-di-filologia-classica-e-italianistica-per-l-a-a-2025-2026/view", "label": "2025-26"}
     ],
     "order": 2
   },

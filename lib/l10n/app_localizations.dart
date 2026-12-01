@@ -139,7 +139,7 @@ abstract class AppLocalizations {
   /// No description provided for @aboutMeDescription.
   ///
   /// In en, this message translates to:
-  /// **'I have a joint PhD in Cultural Heritage in the Digital Ecosystem (University of Bologna) and Engineering Technology (KU Leuven). My work focuses on supporting cultural heritage experts in curating and publishing FAIR data (Findable, Accessible, Interoperable, Reusable) through Semantic Web technologies, without requiring them to become technical experts themselves. That\'s how [HERITRACE](https://opencitations.github.io/heritrace/) came about: a system for curating knowledge graphs that keeps track of who changed what and when.\n\nRight now I\'m a postdoc at the University of Bologna, working on the [GRAPHIA](https://cordis.europa.eu/project/id/101188018) project (Horizon Europe) to bring scattered humanities and social sciences data together into a single knowledge graph. I also work with [OpenCitations](https://opencitations.net/) to make scholarly citation data open and reusable.'**
+  /// **'I have a joint PhD in Cultural Heritage in the Digital Ecosystem (University of Bologna) and Engineering Technology (KU Leuven). My work focuses on supporting cultural heritage experts in curating and publishing FAIR data (Findable, Accessible, Interoperable, Reusable) through Semantic Web technologies, without requiring them to become technical experts themselves. That\'s how [HERITRACE](https://opencitations.github.io/heritrace/) came about: a system for curating knowledge graphs that keeps track of who changed what and when.\n\nRight now I\'m a postdoc at the University of Bologna, working on the [GRAPHIA](https://cordis.europa.eu/project/id/101188018) project (Horizon Europe) to bring scattered Humanities and Social Sciences data together into a single knowledge graph. I also work with [OpenCitations](https://opencitations.net/) to make scholarly citation data open and reusable.'**
   String get aboutMeDescription;
 
   /// No description provided for @skills.
@@ -745,7 +745,7 @@ abstract class AppLocalizations {
   /// No description provided for @tutorPeriod.
   ///
   /// In en, this message translates to:
-  /// **'Oct 1, 2022 - May 1, 2023; Oct 1, 2025 - May 15, 2026'**
+  /// **'Oct 1, 2022 - May 1, 2023; Oct 1, 2025 - Present'**
   String get tutorPeriod;
 
   /// No description provided for @tutorDescription.
